@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>良久团购 · 网络营销课程实验报告</title>
+<style>
+  :root {
+    --coral: #FF7F50;
+    --deepblue: #1B3A5C;
+    --bg: #f8f6f3;
+    --white: #fff;
+    --text: #555;
+    --shadow: 0 2px 18px rgba(0,0,0,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif;
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(160deg, #0F2A45 0%, #1B3A5C 55%, #FF7F50 100%);
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+  }
+  .hero h1 { font-size: 2.6em; font-weight: 900; letter-spacing: 7px; margin-bottom: 6px; }
+  .hero .sub { font-size: 1.05em; opacity: 0.8; letter-spacing: 5px; }
+  .hero .course {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 5px 22px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    font-size: 0.88em;
+    letter-spacing: 4px;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .container { max-width: 920px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  .intro {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 28px 32px;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow);
+    line-height: 1.9;
+    color: var(--text);
+    font-size: 0.95em;
+  }
+
+  /* Cards grid */
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 30px 24px;
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    border: 2px solid transparent;
+    transition: all 0.25s;
+    cursor: pointer;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 32px rgba(0,0,0,0.1);
+    border-color: var(--coral);
+  }
+  .card .c-icon { font-size: 2.6em; margin-bottom: 12px; }
+  .card h3 { font-size: 1.15em; color: var(--deepblue); margin-bottom: 8px; letter-spacing: 2px; }
+  .card p { font-size: 0.85em; color: #999; line-height: 1.6; }
+  .card .tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 14px;
+    border-radius: 12px;
+    font-size: 0.76em;
+    letter-spacing: 2px;
+    background: #FFF5F0;
+    color: var(--coral);
+  }
+
+  /* Table section */
+  .section {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 32px;
+    margin-top: 28px;
+    box-shadow: var(--shadow);
+  }
+  .section h2 {
+    color: var(--deepblue);
+    font-size: 1.3em;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--coral);
+    letter-spacing: 3px;
+  }
+  .section table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+  .section th {
+    background: #FFF8F5;
+    padding: 12px 14px;
+    text-align: left;
+    color: var(--deepblue);
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .section td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #f0f0f0;
+    color: var(--text);
+  }
+  .section td a { color: var(--coral); text-decoration: none; font-weight: 500; }
+  .section td a:hover { text-decoration: underline; }
+  .status-ok { color: #4CAF50; font-weight: 600; }
+
+  .footer {
+    text-align: center;
+    padding: 36px 20px;
+    background: var(--deepblue);
+    color: rgba(255,255,255,0.5);
+    font-size: 0.82em;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>良久团购</h1>
+  <p class="sub">网络营销课程实验报告</p>
+  <p class="course">2025-2026 学年第二学期</p>
+</header>
+
+<div class="container">
+
+  <div class="intro">
+    <p>本报告以<strong>良久团购</strong>为研究对象，围绕网络营销课程六项实验任务展开：
+    SWOT分析与STP定位、品牌VI设计、定价策略、渠道策略、自媒体运营与视频脚本、软文广告、H5互动活动。
+    下方为各项任务的数字成果展示。</p>
+  </div>
+
+  <div class="cards">
+    <a href="brand_vi.html" class="card" target="_blank">
+      <div class="c-icon">🎨</div>
+      <h3>品牌Logo &amp; VI系统</h3>
+      <p>完整品牌视觉识别手册：Logo展示、色彩系统、4条Slogan、字体规范、应用场景。</p>
+      <span class="tag">对应：第一项任务 · 内容3</span>
+    </a>
+
+    <a href="h5_super_festival.html" class="card" target="_blank">
+      <div class="c-icon">📱</div>
+      <h3>H5 超级团购节</h3>
+      <p>手机端 7 页互动活动：封面→主会场→新人礼包→秒杀→邀请有奖→大转盘→分享传播。</p>
+      <span class="tag">对应：第六项任务</span>
+    </a>
+
+    <a href="posters.html" class="card" target="_blank">
+      <div class="c-icon">📢</div>
+      <h3>活动宣传海报</h3>
+      <p>3 款海报设计：横版公众号首图 + 竖版消费者推广海报 + 竖版团长招募海报。</p>
+      <span class="tag">宣传物料 · 多任务覆盖</span>
+    </a>
+
+    <a href="article_1.html" class="card" target="_blank">
+      <div class="c-icon">📝</div>
+      <h3>软文一：日化行业定价揭秘</h3>
+      <p>知识科普型软文——拆解洗衣液成本结构，揭示私域团购如何省下渠道溢价。</p>
+      <span class="tag">对应：第五项任务</span>
+    </a>
+
+    <a href="article_2.html" class="card" target="_blank">
+      <div class="c-icon">💬</div>
+      <h3>软文二：宝妈创业故事</h3>
+      <p>情感故事型软文——真实还原宝妈阿玲从零收入到月入八千的良久创业历程。</p>
+      <span class="tag">对应：第五项任务</span>
+    </a>
+
+    <a href="h5_campus_challenge.html" class="card" target="_blank">
+      <div class="c-icon">🎓</div>
+      <h3>H5 校园省钱挑战赛</h3>
+      <p>面向大学生群体的互动测试H5：省钱指数测试→结果分析→团购解决方案→奖品引导→分享裂变。</p>
+      <span class="tag">对应：第六项任务</span>
+    </a>
+
+    <a href="https://b23.tv/jqG7kTe" class="card" target="_blank">
+      <div class="c-icon">🎬</div>
+      <h3>营销视频 ①</h3>
+      <p>良久团购产品推广短视频。B站在线观看。</p>
+      <span class="tag">对应：第四项任务</span>
+    </a>
+
+    <a href="https://b23.tv/y7QHtE6" class="card" target="_blank">
+      <div class="c-icon">🎥</div>
+      <h3>营销视频 ②</h3>
+      <p>良久团购品牌故事短视频。B站在线观看。</p>
+      <span class="tag">对应：第四项任务</span>
+    </a>
+
+    <a href="logo.svg" class="card" target="_blank">
+      <div class="c-icon">🏠</div>
+      <h3>品牌图标（SVG）</h3>
+      <p>纯矢量图形标记：房子 + 爱心 + 购物袋 + 供应链弧线，可无限缩放。</p>
+      <span class="tag">品牌资产</span>
+    </a>
+  </div>
+
+  <!-- Task status table -->
+  <div class="section">
+    <h2>📋 六项任务完成情况</h2>
+    <table>
+      <thead>
+        <tr><th>任务</th><th>内容</th><th>文字报告</th><th>配套材料</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>第一项</td><td>SWOT分析 + STP定位 + Logo/Slogan/VI设计</td><td class="status-ok">✅ 完成</td><td>brand_vi.html · logo.svg</td></tr>
+        <tr><td>第二项</td><td>定价策略（尾数/渗透/歧视/捆绑/参考价格/动态调价）</td><td class="status-ok">✅ 完成</td><td>纯文字内容</td></tr>
+        <tr><td>第三项</td><td>渠道策略（四级分销+社群终端+良久云仓）</td><td class="status-ok">✅ 完成</td><td>纯文字内容</td></tr>
+        <tr><td>第四项</td><td>自媒体运营 + 2支营销视频</td><td class="status-ok">✅ 已完成</td><td>video_1_product_compare.mp4 · video_2_mom_story.mp4</td></tr>
+        <tr><td>第五项</td><td>软文广告 × 2（知识科普型+情感故事型）</td><td class="status-ok">✅ 完成</td><td>article_1.html · article_2.html</td></tr>
+        <tr><td>第六项</td><td>H5活动页面 × 2（超级团购节+校园挑战赛）</td><td class="status-ok">✅ 完成</td><td>h5_super_festival.html · h5_campus_challenge.html</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <p>良久团购 · 网络营销课程实验报告</p>
+  <p style="margin-top:6px;">2025-2026 学年第二学期</p>
+</footer>
+
+</body>
+</html>
